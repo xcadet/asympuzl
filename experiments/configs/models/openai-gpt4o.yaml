@@ -1,0 +1,3 @@
+model: "gpt-4o"
+source: "openai"
+endpoint: "openai"
